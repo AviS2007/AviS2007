@@ -11,6 +11,7 @@ Electrical Engineering student at the University of Waterloo (Class of 2030). I 
 
 ## Team
 **Midnight Sun Solar Car Team**: BMS analog front end and power electronics
+
 **Orbital Satallite Team**: board verification and bring-up, ESD protection
 
 ## Experience
